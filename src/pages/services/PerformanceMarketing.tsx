@@ -82,7 +82,7 @@ const PerformanceMarketing = () => {
     <div className="min-h-screen">
       {/* Calendly Modal */}
       <PopupModal
-        url="https://calendly.com/salmanabs1512/30min"
+        url="https://calendly.com/abskrishnagiri/30min"
         onModalClose={() => setOpen(false)}
         open={open}
         rootElement={document.getElementById("root")!}

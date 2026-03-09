@@ -1,21 +1,19 @@
 import React from "react";
-import newLogo from "../assets/new-logo.png";
+import BotzupLogo from "@/assets/botzup.png";
 
 const LogoPage = () => {
   return (
-    <div className="min-h-screen flex items-center justify-center bg-gray-50">
-      <div className="text-center p-8 bg-white rounded-xl shadow-lg">
-        <h1 className="text-2xl font-bold mb-6 text-gray-800">New Logo Preview</h1>
-        <div className="flex justify-center">
-          <img 
-            src={newLogo} 
-            alt="New Logo" 
-            className="max-w-md w-full h-auto object-contain"
-          />
-        </div>
+    <div className="min-h-screen flex items-center justify-center bg-blue-600">
+      <div className="bg-white p-6 md:p-10 rounded-3xl shadow-2xl scale-125 transform transition-all hover:scale-150 duration-500 flex items-center justify-center">
+        <img
+          src={BotzupLogo}
+          alt="Botzup Logo"
+          className="max-w-md w-full h-auto object-contain"
+        />
       </div>
     </div>
   );
 };
 
 export default LogoPage;
+

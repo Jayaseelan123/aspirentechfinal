@@ -235,7 +235,7 @@ const SocialMediaMarketing = () => {
         </Button>
 
         <PopupModal
-          url="https://calendly.com/salmanabs1512/30min"
+          url="https://calendly.com/abskrishnagiri/30min"
           open={open}
           onModalClose={() => setOpen(false)}
           rootElement={document.getElementById("root")!}

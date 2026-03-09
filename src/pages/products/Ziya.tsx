@@ -31,7 +31,7 @@ const Ziya = () => {
     },
     {
       icon: Clock,
-      title: '24/7 Operations',
+      title: '24/7 Operations and 365 days',
       description: 'Round-the-clock availability for global business needs'
     },
     {
@@ -60,7 +60,7 @@ const Ziya = () => {
                   <img src={ziyaLogo} alt="Ziya Logo" className="h-12 md:h-16 w-auto object-contain" />
                 </div>
                 <h1 className="text-5xl md:text-6xl font-black mb-0 tracking-tight">
-                  <span className="text-white">Ziya.ai</span>
+                  <span className="text-white">Ziya</span>
                 </h1>
               </div>
               <p className="text-xl text-white/95 max-w-xl leading-relaxed mb-10 opacity-90 text-center lg:text-left">
@@ -111,7 +111,7 @@ const Ziya = () => {
             <div>
               <h2 className="text-3xl font-bold mb-6">AI That Works for Your Business</h2>
               <p className="text-muted-foreground mb-8 leading-relaxed">
-                Ziya.ai combines the power of AI telecalling agents with sophisticated workflow automation
+                Ziya combines the power of AI telecalling agents with sophisticated workflow automation
                 to create a comprehensive business automation platform that scales with your needs.
               </p>
 
@@ -145,7 +145,7 @@ const Ziya = () => {
           <div className="text-center mb-16">
             <h2 className="text-3xl font-bold mb-6">Two Powerful Solutions in One Platform</h2>
             <p className="text-muted-foreground max-w-2xl mx-auto">
-              Ziya.ai offers comprehensive automation through AI agents and workflow management.
+              Ziya offers comprehensive automation through AI agents and workflow management.
             </p>
           </div>
 
@@ -197,7 +197,7 @@ const Ziya = () => {
           <div className="text-center mb-16">
             <h2 className="text-3xl font-bold mb-6">Perfect For Every Industry</h2>
             <p className="text-muted-foreground max-w-2xl mx-auto">
-              Ziya.ai's intelligent automation adapts to the unique needs of your sector.
+              Ziya's intelligent automation adapts to the unique needs of your sector.
             </p>
           </div>
 
@@ -264,7 +264,7 @@ const Ziya = () => {
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <h2 className="text-3xl font-bold mb-6 text-gray-900">Ready to Scale with AI Automation?</h2>
           <p className="text-lg text-gray-600 mb-8">
-            Join forward-thinking businesses using Ziya.ai to automate operations and accelerate growth.
+            Join forward-thinking businesses using Ziya to automate operations and accelerate growth.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link

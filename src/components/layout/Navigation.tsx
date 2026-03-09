@@ -40,8 +40,8 @@ const Navigation = () => {
   ];
 
   const products = [
-    { name: "botzup", path: "/products/botzup" },
-    { name: "Ziya.ai", path: "/products/ziya" },
+    { name: "Botzup", path: "/products/botzup" },
+    { name: "Ziya", path: "/products/ziya" },
     { name: "Tapion", path: "/products/tapion" },
     { name: "Ecom", path: "/products/ecom" },
 
@@ -230,7 +230,7 @@ const Navigation = () => {
 
       {/* Calendly Popup */}
       <PopupModal
-        url="https://calendly.com/salmanabs1512/30min"
+        url="https://calendly.com/abskrishnagiri/30min"
         onModalClose={() => setIsCalendlyOpen(false)}
         open={isCalendlyOpen}
         rootElement={document.getElementById("root")}

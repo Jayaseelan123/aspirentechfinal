@@ -162,7 +162,7 @@ const BusinessAutomation = () => {
         </div>
       </section>
 
-      
+
 
       {/* Automation Areas */}
       <section className="py-20 px-4 bg-muted/30">
@@ -289,7 +289,7 @@ const BusinessAutomation = () => {
 
                 {/* Calendly Modal */}
                 <PopupModal
-                  url="https://calendly.com/salmanabs1512/30min"
+                  url="https://calendly.com/abskrishnagiri/30min"
                   onModalClose={() => setOpen(false)}
                   open={open}
                   rootElement={document.getElementById("root")!}

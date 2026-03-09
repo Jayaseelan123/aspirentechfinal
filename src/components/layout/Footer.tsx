@@ -18,7 +18,7 @@ const Footer = () => {
     { name: "botzup", path: "/products/botzup" },
     { name: "Tapion", path: "/products/tapion" },
     { name: "Ecom", path: "/products/ecom" },
-    { name: "Ziya.ai", path: "/products/ziya" },
+    { name: "Ziya", path: "/products/ziya" },
   ];
 
   return (

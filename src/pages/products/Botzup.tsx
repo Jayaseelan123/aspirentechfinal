@@ -71,7 +71,7 @@ const Botzup = () => {
                 />
               </div>
               <h1 className="text-5xl md:text-6xl font-black tracking-tight">
-                <span className="text-white">botzup</span>
+                <span className="text-white"></span>
               </h1>
             </div>
 

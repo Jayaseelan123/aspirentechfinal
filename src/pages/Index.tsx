@@ -60,7 +60,7 @@ const Index = () => {
   // ✅ Products array with imported images
   const products = [
     { name: 'botzup', description: 'AI-powered business automation platform', image: BotzupLogo, path: '/products/botzup' },
-    { name: 'Ziya.ai', description: 'Telecalling AI agents & workflow automation', image: ZiyaLogo, path: '/products/ziya' },
+    { name: 'Ziya', description: 'Telecalling AI agents & workflow automation', image: ZiyaLogo, path: '/products/ziya' },
     { name: 'Tapion', description: 'NFC-based smart business cards', image: TapionLogo, path: '/products/tapion' },
     { name: 'Ecom', description: 'Complete e-commerce SaaS platform', image: EcomLogo, path: '/products/ecom' },
   ];

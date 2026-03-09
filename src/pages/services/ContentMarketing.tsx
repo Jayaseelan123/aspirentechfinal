@@ -136,8 +136,38 @@ const ContentMarketing = () => {
         </div>
       </section>
 
+      {/* STRATEGIC PROCESS SECTION (FROM IMAGE) */}
+      <section className="py-24 px-4 bg-white">
+        <div className="container mx-auto">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl font-bold text-gray-900 mb-4">Our Content Excellence Process</h2>
+            <p className="text-lg text-muted-foreground">A systematic approach to creating content that drives business growth.</p>
+          </div>
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+            {process.map((item, index) => (
+              <div
+                key={index}
+                className="relative p-8 bg-white border border-gray-100 rounded-3xl shadow-xl hover:shadow-2xl transition-all duration-500 group overflow-hidden"
+              >
+                <div className="absolute -right-4 -top-2 text-8xl font-black text-blue-500/10 transition-all group-hover:text-blue-500/20 group-hover:scale-110">
+                  {item.step}
+                </div>
+                <div className="relative z-10">
+                  <h3 className="text-2xl font-bold text-gray-900 mb-4 group-hover:text-primary transition-colors">
+                    {item.title}
+                  </h3>
+                  <p className="text-muted-foreground leading-relaxed">
+                    {item.description}
+                  </p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* CONTENT TYPES */}
-      <section className="py-20 px-4 bg-background">
+      <section className="py-20 px-4 bg-slate-50">
         <div className="container mx-auto">
           <div className="text-center mb-16">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
@@ -152,7 +182,7 @@ const ContentMarketing = () => {
             {contentTypes.map((type, index) => (
               <Card
                 key={index}
-                className="bg-gradient-card border-0 shadow-card hover:shadow-glow transition-all overflow-hidden group"
+                className="bg-white border-0 shadow-card hover:shadow-glow transition-all overflow-hidden group"
               >
                 <div className="h-48 overflow-hidden relative">
                   <img
@@ -181,26 +211,6 @@ const ContentMarketing = () => {
         </div>
       </section>
 
-      {/* PROCESS */}
-      <section className="py-20 px-4 bg-muted/30">
-        <div className="container mx-auto">
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
-            {process.map((item, index) => (
-              <Card key={index} className="relative shadow-card border-0">
-                <CardHeader>
-                  <div className="absolute top-4 right-4 text-6xl font-bold text-primary/20">
-                    {item.step}
-                  </div>
-                  <CardTitle>{item.title}</CardTitle>
-                </CardHeader>
-                <CardContent>
-                  <CardDescription>{item.description}</CardDescription>
-                </CardContent>
-              </Card>
-            ))}
-          </div>
-        </div>
-      </section>
 
       {/* BENEFITS */}
       <section className="py-20 px-4 bg-background">
@@ -254,7 +264,7 @@ const ContentMarketing = () => {
 
       {/* CALENDLY */}
       <PopupModal
-        url="https://calendly.com/salmanabs1512/30min"
+        url="https://calendly.com/abskrishnagiri/30min"
         open={open}
         onModalClose={() => setOpen(false)}
         rootElement={document.getElementById("root")}
